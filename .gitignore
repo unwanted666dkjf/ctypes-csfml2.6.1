@@ -1,0 +1,9 @@
+dist/
+build/
+config/
+__pycache__/
+ctypes_csfml.egg-info/
+*.pyc
+*.pyo
+make_ctypes.py
+find_misorder.py
